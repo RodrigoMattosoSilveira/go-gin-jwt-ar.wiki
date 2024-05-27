@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki)
