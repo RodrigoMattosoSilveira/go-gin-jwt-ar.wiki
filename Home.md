@@ -9,5 +9,5 @@ Although I found a number of blogs with good examples, I noticed that I was havi
 I wrote this repository to help me learn JWT Authorization and Authentication and to share what I learned.
 
 This tutorial unfolds in two parts:
-* The AR Software System - The Client, HTTP Server, HTTP Request/Response Handling logic, and the Database. We will be able to Create, Read entities, Update, and Delete AR entities. None of these operations will be constrained by Authentication or Authorization.
-* The Secured AR Software System - We will enforce Authentication via email and password, to enable an actor to gain access to the AR service; and a JWT token, granted at authentication time, to allow an authenticated actor to CRUD their own AR entities. 
+* `The AR Software System` - The Client, HTTP Server, HTTP Request/Response Handling logic, and the Database. We will be able to Create, Read entities, Update, and Delete AR entities. None of these operations will be constrained by Authentication or Authorization.
+* `The Secured AR Software System` - We will enforce Authentication via email and password, to enable an actor to gain access to the AR service; and a JWT token, granted at authentication time, to allow an authenticated actor to CRUD their own AR entities. 
