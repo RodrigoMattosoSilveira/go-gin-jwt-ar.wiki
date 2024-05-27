@@ -3,4 +3,5 @@
 * [Technology Background](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki/Technology-Background)
 * [Phase I: The Action Required Software System]()
   * [Use Cases](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki/Phase-I-Use-Cases)
+  * [Components](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki/Phase-I-Components)
 * [Links and References](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki/Links-and-References)
