@@ -1,4 +1,4 @@
-Authentication & Authorization with Go, Gin, & JWT
+# Authentication & Authorization with Go, Gin, & JWT
 
 Recently I attempted refactor a simple software system using [Go](https://go.dev/) and [Gin](https://gin-gonic.com/docs/) to include [JWT](https://jwt.io/) Authorization and Authentication. 
 
