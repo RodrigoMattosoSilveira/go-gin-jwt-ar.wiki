@@ -1,1 +1,2 @@
 [Home](https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki)
+[Authentication & Authorization}(https://github.com/RodrigoMattosoSilveira/go-gin-jwt-ar/wiki/Authentication-&-Authorization)
