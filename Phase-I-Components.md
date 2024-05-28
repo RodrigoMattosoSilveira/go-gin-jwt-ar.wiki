@@ -2,8 +2,9 @@
 
 We have 3 nodes, each with their own packages and components:
 - `Client` - I'll use [cURL](https://curl.se/docs/manpage.html) to request HTTP server services and receive HTTP server responses; I'll integrate a nicer user experience later;
-- `Action Required` - This is where the software system core logic resides, split into a couple of packages:
-	- **HTTP Server** - I'll configure the Gin routers required to support the  HTTP server requests and responses; the Gin logic is completely under the hood, making it a very simple tool to integrate;
+- `Action Required` - This is where the software system core logic resides, split into three packages:
+	- **Main** - This package uses the `HTTP Server` API to configure the manner in which it will interact with the `Application Logic`, and the database API to gain a handle which will be used to Read / Write to the database; 
+        - **HTTP Server** - I'll configure the Gin routers required to support the HTTP server requests and responses; the Gin logic is completely under the hood, making it a very simple tool to integrate;
 	- **Application Logic** - This is where the software system core logic resides, split into a few components, all of which have `gin.Context` as their first parameter; it is the most important part of Gin; it carries request details, validates and serializes JSON, and more. (Despite the similar name, this is different from Go’s built-in [context](https://go.dev/pkg/context/) package.):
 		- _**Controller**_ - It exposes the routing required to handle the HTTP Requests and return the HTTP Responses; it also uses the CRUD interface (same as CRUD1) to interact any Service component that implements it; it includes logic to validate the requests; it uses the Service Interface to call application services. I'll integrated Gin Middleware components later;
 		- _**Service**_ -  Logic that exposes the CRUD interface (same as CRUD1) to easily integrate to ANY Controller; it also uses the CRUD interface to interact with the repositories that implement it. For now, pass thru logic, that uses the Repository Interface to call the Repository logic;
